@@ -1,0 +1,26 @@
+<html>
+<h1>  search </h1>
+<form method ="POST">
+{% csrf_token %}
+<br>enter nameToSearch :<input type="text" name="name"></br>
+<br>enter deptToSearch :<input type="text" name="dept"></br>
+
+<input type="submit" value="search1">
+</form>
+<h1>
+
+{% if msg %}
+<br> {{msg}} </br>
+{% endif %}
+
+{% if staff %}
+<br> sid {{staff.sid}} </br>
+<br> name {{staff.name }}</br>
+<br> age {{staff.age}} </br>
+<br>dept {{ staff.dept}} </br>
+<br>email {{staff.email}} </br>
+<br> phone {{staff.phone}} </br>
+
+{% endif %}
+</h1>
+</html>

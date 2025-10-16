@@ -1,0 +1,12 @@
+<html>
+<h1>  DELETION </h1>
+<form method= "POST">
+{% csrf_token %}
+<br> enter name :<input type="text" name="name"></br>
+<input type="submit" value="delete">
+</form>
+
+<h1>
+<br> {{msg}} </br>
+</h1>
+</html>

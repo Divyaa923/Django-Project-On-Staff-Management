@@ -1,0 +1,30 @@
+<html>
+<h1>  DETAILS </h1>
+<table border ="1">
+<tr>
+<th> id  </th>
+<th> name  </th>
+<th> age  </th>
+<th> department </th>
+<th> email  </th>
+<th> phone </th>
+
+</tr>
+
+{% for staff in staffs %}
+<tr>
+<td> {{staff.sid}} </td>
+<td> {{staff.name }}</td>
+<td> {{staff.age}} </td>
+<td>{{ staff.dept}} </td>
+<td> {{staff.email}} </td>
+<td> {{staff.phone}} </td>
+</tr>
+{% endfor %}
+
+</table>
+</html>
+
+
+
+

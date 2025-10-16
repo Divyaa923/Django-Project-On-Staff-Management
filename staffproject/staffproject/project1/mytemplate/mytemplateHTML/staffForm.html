@@ -1,0 +1,29 @@
+<html>
+<h1>  staff details </h1>
+<form method ="POST">
+{% csrf_token %}
+<br> enter id :<input type="text" name="id"></br>
+<br> enter name :<input type="text" name="name"></br>
+<br> enter age :<input type="text" name="age"></br>
+<br> enter email :<input type="text" name="email"></br>
+<br> enter phone :<input type="text" name="phone"></br>
+<br> enter department :<input type="text" name="dept"></br>
+<input type= "submit" value="addstaff">
+</form>
+
+<h1>
+{% if flag == 1 %}
+<br> ID {{obj.sid}} </br>
+<br> NAME {{obj.name}} </br>
+<br> AGE {{obj.age}} </br>
+<br> EMAIL {{obj.email}} </br>
+<br> PHONE {{obj.phone}} </br>
+<br> DEPT {{obj.dept}} </br>
+{% elif flag == 2 %}
+<br> {{msg}} </br>
+
+{% endif %}
+
+</h1>
+</html>
+

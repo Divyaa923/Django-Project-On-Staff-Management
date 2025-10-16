@@ -1,0 +1,23 @@
+<html>
+<h1> update </h1>
+<form method="POST">
+{% csrf_token %}
+<br>enter new phone :<input type="text" name="phone"></br>
+<br>enter name :<input type="text" name="name"></br>
+<br>enter new mail :<input type="text" name="email"></br>
+<input type="submit" value="update">
+</form>
+
+<h1>
+<br> updated </br>
+{% if staff %}
+<br> sid {{staff.sid}} </br>
+<br> name {{staff.name }}</br>
+<br> age {{staff.age}} </br>
+<br>dept {{ staff.dept}} </br>
+<br>email {{staff.email}} </br>
+<br> phone {{staff.phone}} </br>
+
+{% endif %}
+</h1>
+</html>
